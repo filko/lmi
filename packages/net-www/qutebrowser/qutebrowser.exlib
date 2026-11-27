@@ -23,9 +23,10 @@ SLOT="0"
 MYOPTIONS="adblock [[ description = [ Use Brave's adblock (unpackaged) ] ]]"
 
 DEPENDENCIES="
-    run:
+    build+run:
         dev-python/Jinja2[python_abis:*(-)?][>2.9]
         dev-python/Pygments[python_abis:*(-)?]
+    run:
         dev-python/PyYAML[python_abis:*(-)?]
         dev-python/PyQt6[python_abis:*(-)?][sql][>6.2.2]
         dev-python/PyQt6WebEngine[python_abis:*(-)?][>6.2.2]
